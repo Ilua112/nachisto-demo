@@ -1,0 +1,1 @@
+{ "name": "Начисто", "short_name": "Начисто", "lang": "ru", "start_url": "/", "display": "standalone", "background_color": "#06202C", "theme_color": "#06202C", "icons": [{ "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }
